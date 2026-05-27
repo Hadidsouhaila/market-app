@@ -1,0 +1,27 @@
+# Maven build output
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.classpath
+*.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Distribution (لا ترفعها على GitHub — تُنشأ تلقائياً)
+dist/
+
+# Logs
+*.log
+logs/
+
+# Database (لا ترفعها — بيانات شخصية)
+*.db
+*.db-shm
+*.db-wal
